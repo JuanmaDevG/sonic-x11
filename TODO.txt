@@ -1,0 +1,3 @@
+Transform this thing into a github repo with gh.
+
+Keep this project only in X11. Move the project to wayland + OpenGL or vulkan.
